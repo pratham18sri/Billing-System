@@ -1,0 +1,25 @@
+{
+  "name": "VAIN and VAGUE Billing Studio",
+  "short_name": "V&V Billing",
+  "description": "Retail billing, PDF receipt generation, and WhatsApp sharing studio for VAIN and VAGUE Clothing.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF5EF",
+  "theme_color": "#650F22",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

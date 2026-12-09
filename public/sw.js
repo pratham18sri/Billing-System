@@ -1,10 +1,10 @@
-const CACHE_NAME = 'vv-billing-v2';
+const CACHE_NAME = 'vv-billing-v3';
 
 const PRECACHE_URLS = [
   '/',
   '/index.html',
   '/manifest.webmanifest',
-  '/logo.jpg',
+  '/logo.png',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
   '/icons/apple-touch-icon.png',

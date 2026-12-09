@@ -139,7 +139,7 @@ function measureImageDimensions(dataUrl: string): Promise<{ width: number; heigh
 
 async function loadBrandLogo(customLogoDataUrl?: string): Promise<LoadedLogo | null> {
   if (typeof window === 'undefined') return null;
-  const source = customLogoDataUrl?.trim() || '/logo.jpg';
+  const source = customLogoDataUrl?.trim() || '/logo.png';
   if (cachedLogos.has(source)) {
     return cachedLogos.get(source) ?? null;
   }
@@ -241,8 +241,8 @@ export async function generateInvoicePdf(
 
   // Uploaded Brand Logo (centered, exact original aspect ratio)
   if (logo) {
-    const maxLogoHeight = isThermal ? 18 : isA4 ? 28 : 22;
-    const maxLogoWidth = contentWidth * (isThermal ? 0.65 : 0.48);
+    const maxLogoHeight = isThermal ? 16 : isA4 ? 26 : 20;
+    const maxLogoWidth = contentWidth * (isThermal ? 0.65 : 0.45);
     let drawW = maxLogoHeight * logo.aspectRatio;
     let drawH = maxLogoHeight;
     if (drawW > maxLogoWidth) {

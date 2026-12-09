@@ -174,7 +174,7 @@ export function App() {
     settings.tax,
   ]);
 
-  const logoSrc = settings.customLogoDataUrl || '/logo.jpg';
+  const logoSrc = settings.customLogoDataUrl || '/logo.png';
 
   const validateDraft = (): string | null => {
     const phoneCheck = validateWhatsAppPhone(draft.countryCode, draft.customerPhone);

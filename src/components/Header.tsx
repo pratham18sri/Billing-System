@@ -29,9 +29,9 @@ export const Header: React.FC<HeaderProps> = ({
         {/* Brand Logo + Studio Title */}
         <div className="flex min-w-0 items-center gap-2.5 sm:gap-3.5">
           <img
-            src={logoSrc || '/logo.jpg'}
+            src={logoSrc || '/logo.png'}
             alt={brandName}
-            className="h-11 w-11 shrink-0 rounded-xl border border-[#E7DFD7] bg-[#F8F5F1] object-contain sm:h-12 sm:w-12"
+            className="h-10 w-auto max-w-[110px] shrink-0 object-contain sm:h-11 sm:max-w-[130px]"
           />
           <div className="min-w-0">
             <div className="flex items-center gap-2">

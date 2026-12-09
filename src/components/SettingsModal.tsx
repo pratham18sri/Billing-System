@@ -87,9 +87,9 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
 
             <div className="mb-4 flex flex-wrap items-center gap-3 rounded-xl border border-[#ECE4DC] bg-[#FAF8F6] p-3">
               <img
-                src={form.customLogoDataUrl || '/logo.jpg'}
+                src={form.customLogoDataUrl || '/logo.png'}
                 alt="Current Brand Logo"
-                className="h-14 w-14 rounded-xl border border-[#E7DFD7] bg-white object-contain"
+                className="h-14 w-auto max-w-[140px] object-contain"
               />
               <div className="flex flex-1 flex-wrap items-center justify-end gap-2">
                 <button

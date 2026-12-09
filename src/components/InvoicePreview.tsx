@@ -139,9 +139,9 @@ export const InvoicePreview: React.FC<InvoicePreviewProps> = ({
           >
             <div className="border-t-2 border-[#C4A484] pt-4 text-center">
               <img
-                src={logoSrc || '/logo.jpg'}
+                src={logoSrc || '/logo.png'}
                 alt={bill.shopSnapshot.brandName}
-                className="mx-auto mb-2.5 h-20 w-20 rounded-xl object-contain"
+                className="mx-auto mb-2.5 h-20 w-auto max-w-[200px] object-contain"
               />
               <h3 className="font-brand text-lg font-bold text-[#3E131D]">
                 {bill.shopSnapshot.brandName}
